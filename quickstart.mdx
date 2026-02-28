@@ -1,80 +1,110 @@
 ---
-title: "Quickstart"
-description: "Start building awesome documentation in minutes"
+title: Quickstart
+description: Create your first Valorant strategy in Icarus
 ---
 
-## Get started in three steps
+# Quickstart
 
-Get your documentation site running locally and make your first customization.
+This guide walks you through creating your first strategy in Icarus, from downloading the app to saving your completed strategy.
 
-### Step 1: Set up your local environment
+## Download and install
 
-<AccordionGroup>
-  <Accordion icon="copy" title="Clone your docs locally">
-    During the onboarding process, you created a GitHub repository with your docs content if you didn't already have one. You can find a link to this repository in your [dashboard](https://dashboard.mintlify.com).
+<Steps>
+  <Step title="Get Icarus from the Microsoft Store">
+    Download Icarus from the [Microsoft Store](https://apps.microsoft.com/detail/9PBWHHZRQFW6?hl=en-us&gl=US&ocid=pdpshare).
+  </Step>
+  
+  <Step title="Launch the app">
+    Once installed, launch Icarus from your Start menu. The app will initialize local storage and display the folder navigator interface.
+  </Step>
+</Steps>
+
+## Create your first strategy
+
+<Steps>
+  <Step title="Click Create Strategy">
+    From the main folder navigator screen, click the **Create Strategy** button in the top-right toolbar.
+  </Step>
+  
+  <Step title="Name your strategy">
+    Enter a descriptive name for your strategy in the dialog (e.g., "Haven A Site Execute"). Click **Create** or press Enter to continue.
     
-    To clone the repository locally so that you can make and preview changes to your docs, follow the [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) guide in the GitHub docs.
-  </Accordion>
-  <Accordion icon="rectangle-terminal" title="Start the preview server">
-    1. Install the Mintlify CLI: `npm i -g mint`
-    2. Navigate to your docs directory and run: `mint dev`
-    3. Open `http://localhost:3000` to see your docs live!
+    <Note>
+      Strategy names can be changed later by right-clicking the strategy in your library and selecting **Rename**.
+    </Note>
+  </Step>
+  
+  <Step title="Select a map">
+    Your strategy opens on the default map (Ascent). To change maps, click the **Map Selector** in the top toolbar and choose from available Valorant maps including Bind, Haven, Split, Icebox, Breeze, Fracture, Pearl, Lotus, Sunset, and Abyss.
+  </Step>
+</Steps>
+
+## Draw on the map
+
+<Steps>
+  <Step title="Select drawing tools">
+    In the right sidebar, you'll find the **Drawing Tools** section with options for:
+    - **Color**: Choose from preset colors for your lines
+    - **Stroke**: Toggle between solid and dotted lines
+    - **Arrow**: Add arrows to show movement direction
+  </Step>
+  
+  <Step title="Draw on the map">
+    Click and drag on the map to create freehand drawings. Hold shift while drawing to create straight lines between two points.
     
-    <Tip>Your preview updates automatically as you edit files.</Tip>
-  </Accordion>
-</AccordionGroup>
+    <Tip>
+      Use the pen tool for movement paths and the arrow option to indicate direction. Dotted lines work well for optional or alternative paths.
+    </Tip>
+  </Step>
+  
+  <Step title="Add agents">
+    Scroll down in the sidebar to the **Agents** section. Drag agent icons onto the map to position them. You can:
+    - Filter agents by role (Duelist, Controller, Initiator, Sentinel)
+    - Resize agents by clicking and dragging the corners
+    - Rotate agents by dragging the rotation handle
+  </Step>
+  
+  <Step title="Place abilities">
+    Select an agent to view their abilities in the sidebar. Drag ability icons onto the map to show utility placement like smokes, walls, or flashes.
+  </Step>
+  
+  <Step title="Add text and annotations">
+    Use the **Text** tool in the sidebar to add labels, callouts, or strategy notes directly on the map. Click to place text, then type your content.
+  </Step>
+</Steps>
 
-### Step 2: Deploy your changes
+## Save and organize
 
-<AccordionGroup>
-  <Accordion icon="github" title="Install our GitHub app">
-    Install the Mintlify GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app).
+<Steps>
+  <Step title="Auto-save is enabled">
+    Icarus automatically saves your work as you create. Changes are persisted to Hive local storage after a brief delay when you stop editing.
     
-    Our GitHub app automatically deploys your changes to your docs site, so you don't need to manage deployments yourself.
-</Accordion>
-<Accordion icon="palette" title="Update your site name and colors">
-    For a first change, let's update the name and colors of your docs site.
-
-    1. Open `docs.json` in your editor.
-    2. Change the `"name"` field to your project name.
-    3. Update the `"colors"` to match your brand.
-    4. Save and see your changes instantly at `http://localhost:3000`.
-
-    <Tip>Try changing the primary color to see an immediate difference!</Tip>
-  </Accordion>
-</AccordionGroup>
-
-### Step 3: Go live
-
-<Accordion icon="rocket" title="Publish your docs">
-  1. Commit and push your changes.
-  2. Your docs will update and be live in moments!
-</Accordion>
+    <Note>
+      You can see the save indicator in the top-left when auto-save triggers. To manually save, use the **Save** button or keyboard shortcut.
+    </Note>
+  </Step>
+  
+  <Step title="Return to library">
+    Click the **Home** icon in the top-left to return to the folder navigator. Your strategy is now saved in your library.
+  </Step>
+  
+  <Step title="Organize with folders (optional)">
+    Back in the folder navigator:
+    1. Click **Add Folder** to create organization folders
+    2. Drag your strategy into folders to keep them organized
+    3. Create nested folders for team compositions, maps, or site strategies
+  </Step>
+</Steps>
 
 ## Next steps
 
-Now that you have your docs running, explore these key features:
+Now that you've created your first strategy, explore these features:
 
-<CardGroup cols={2}>
+- [Add multiple pages](/guide/pages-and-navigation) to show different phases of your strategy
+- [Create lineups](/features/lineups) with screenshots and position markers
+- [Export and share](/guide/exporting-and-sharing) your strategies with teammates as `.ica` files
+- [Learn keyboard shortcuts](/guide/keyboard-shortcuts) to speed up your workflow
 
-<Card title="Write Content" icon="pen-to-square" href="/essentials/markdown">
-  Learn MDX syntax and start writing your documentation.
-</Card>
-
-<Card title="Customize style" icon="palette" href="/essentials/settings">
-  Make your docs match your brand perfectly.
-</Card>
-
-<Card title="Add code examples" icon="square-code" href="/essentials/code">
-  Include syntax-highlighted code blocks.
-</Card>
-
-<Card title="API documentation" icon="code" href="/api-reference/introduction">
-  Auto-generate API docs from OpenAPI specs.
-</Card>
-
-</CardGroup>
-
-<Note>
-  **Need help?** See our [full documentation](https://mintlify.com/docs) or join our [community](https://mintlify.com/community).
-</Note>
+<Tip>
+  Check out the [full drawing tools guide](/guide/drawing-tools) to master all the annotation options available in Icarus.
+</Tip>
